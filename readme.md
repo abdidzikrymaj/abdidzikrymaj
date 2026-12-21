@@ -1,23 +1,42 @@
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/AbdiDzikry/AbdiDzikry/main/banner.jpg" alt="Sulthan Abdi Dzikry - Sakura Industrial Banner" onerror="this.src='https://i.ibb.co/68vM83pM/sakura-banner.jpg';" />
-
-*(Catatan: Unggah gambar banner di atas ke repository Anda sebagai `banner.jpg` agar tautannya langsung aktif, atau gunakan URL hosting Anda)*
-
-<br/>
-
 ```text
-╭────────────────────────────────────────────────────────────────────────╮
-│  OPERATOR  :: SULTHAN ABDI DZIKRY                                      │
-│  ROLE      :: SOFTWARE ENGINEER & INDUSTRIAL UI/UX DESIGNER            │
-│  MINDSET   :: KAIZEN — CONTINUOUS IMPROVEMENT, ONE STEP AT A TIME      │
-│  TELEMETRY :: ● ACTIVE SHIFT / DIGITAL PRODUCTION LINE                 │
-╰────────────────────────────────────────────────────────────────────────╯
+╭──────────────────────────────────────────────────────────────────────────╮
+│                                                                          │
+│   _____ _   _ _    _____ _   _    _    _   _                             │
+│  / ____| | | | |  |_   _| | | |  / \  | \ | |                            │
+│  \___ \| | | | |    | | | |_| | / _ \ |  \| |   ✿  K A I Z E N  ✿       │
+│   ___) | |_| | |___ | | |  _  |/ ___ \| |\  |   SAKURA INDUSTRIAL ED.    │
+│  |____/ \___/|_____||_| |_| |_/_/   \_\_| \_|                            │
+│                                                                          │
+│   ━━━  S U L T H A N   A B D I   D Z I K R Y  ━━━━━━━━━━━━━━━━━━━━━━━    │
+│                                                                          │
+├──────────────────────────────────────────────────────────────────────────┤
+│  OPERATOR  :: SULTHAN ABDI DZIKRY                                        │
+│  ROLE      :: SOFTWARE ENGINEER & INDUSTRIAL UI/UX DESIGNER              │
+│  MINDSET   :: CONTINUOUS IMPROVEMENT, ONE SMALL STEP AT A TIME           │
+│  TELEMETRY :: ● ACTIVE SHIFT / DIGITAL PRODUCTION LINE                   │
+╰──────────────────────────────────────────────────────────────────────────╯
 ```
 
-<sub>✿ <b>改 善 · より良く変わる</b> — <i>Continuous improvement, one small step at a time.</i> ✿</sub>
+<sub>✿ <b>改 善 · より良く変わる</b> — <i>Change for the better</i> ✿</sub>
 
 <br/><br/>
+
+<table>
+  <tr>
+    <td align="left">
+      <code>🔴 🟡 🟢</code> &nbsp;&nbsp; <b>sakura_display.exe</b> — <code>./assets/sakura.gif</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="760">
+      <img src="./assets/sakura.gif" width="100%" alt="Sakura Anime Visual Window" />
+    </td>
+  </tr>
+</table>
+
+<br/>
 
 <a href="https://website-sulthan.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&pause=1200&color=E06C88&center=true&vCenter=true&width=640&height=42&lines=Software+Engineer+%26+UI%2FUX+Designer;Engineering+Systems+for+Real+World+Operations;Building+ERP%2FWMS+%26+Quality+Systems;ZERO+DEFECT+MINDSET+%E3%83%BB+%E4%B8%8D%E8%89%AF%E3%82%BC%E3%83%AD" alt="Sakura Typing Banner" />
@@ -128,3 +147,102 @@ I bring manufacturing discipline into digital engineering. My approach combines 
       <img src="https://img.shields.io/badge/BACKEND-Express-F48FB1?style=flat-square&labelColor=3D2531" alt="Express" />
       <img src="https://img.shields.io/badge/CHARTS-Recharts-E87A90?style=flat-square&labelColor=3D2531" alt="Recharts" />
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>✿ ORDER 03 · ENTERPRISE WORKSPACE</b></sub>
+      <h3>DOORS Digital Ecosystem</h3>
+      <p><i>Smart Facility & Meeting Room Reservation Engine</i></p>
+      <ul>
+        <li><b>Organization:</b> PT Dharma Polimetal Tbk</li>
+        <li><b>Optimization:</b> Compressed a 6-step reservation flow into 4 steps using the KLM model.</li>
+        <li><b>Scale:</b> Utilized by 1,000+ active enterprise employees with zero schedule collisions.</li>
+      </ul>
+      <img src="https://img.shields.io/badge/STACK-React-FFB7C5?style=flat-square&labelColor=3D2531" alt="React" />
+      <img src="https://img.shields.io/badge/UI-Tailwind-F48FB1?style=flat-square&labelColor=3D2531" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/API-REST-E87A90?style=flat-square&labelColor=3D2531" alt="REST API" />
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>✿ ORDER 04 · RESEARCH & STRATEGY</b></sub>
+      <h3>Digital Quality & Strategy Research</h3>
+      <p><i>Applied Research on Human Error & Lean Software</i></p>
+      <ul>
+        <li><b>Focus:</b> Connecting shop-floor Kaizen principles with digital design systems and software usability.</li>
+        <li><b>Topics:</b> Continuous inspection, KLM latency optimization, and institutional trust architectures.</li>
+      </ul>
+      <br/>
+      <a href="https://website-sulthan.vercel.app/blog">
+        <img src="https://img.shields.io/badge/✿_READ_PAPERS-INSIGHTS_ARCHIVE-E87A90?style=flat-square&labelColor=3D2531" alt="Read Papers" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## ✿ 04 / KPI パネル — TELEMETRY & GAUGES
+
+*An engineering dashboard for continuous learning, experimentation, and professional growth.*
+
+```text
+╭────────────────────────────────────────────────────────────────╮
+│ SYSTEM TELEMETRY / ENGINEERING PROFILE                         │
+├────────────────────────────────────────────────────────────────┤
+│ ENGINEERING MINDSET  :: ████████████████████  KAIZEN           │
+│ ACTIVE DEVELOPMENT   :: ████████████░░░░░░░░  ITERATION        │
+│ LEARNING CAPACITY    :: ████████████████░░░░  EXPANDING        │
+│ COLLABORATION        :: ████████████████████  OPEN             │
+╰────────────────────────────────────────────────────────────────╯
+```
+
+<div align="center">
+  <a href="https://github.com/AbdiDzikry">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdiDzikry&show_icons=true&bg_color=FFF5F8&border_color=FFD6E0&title_color=3D2531&icon_color=E87A90&text_color=5C434F&ring_color=F48FB1" alt="GitHub Statistics" />
+  </a>
+  <a href="https://github.com/AbdiDzikry">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdiDzikry&layout=compact&bg_color=FFF5F8&border_color=FFD6E0&title_color=3D2531&text_color=5C434F" alt="Top Languages" />
+  </a>
+</div>
+
+---
+
+## ✿ 05 / 相談窓口 — COMMUNICATION DISPATCH
+
+*Have a challenging engineering problem, a workflow worth improving, or a digital product to build? Let's connect.*
+
+```text
+╭────────────────────────────────────────────────────────────────────────╮
+│  DISPATCH TERMINAL :: ● OPEN                                           │
+├────────────────────────────────────────────────────────────────────────┤
+│  portfolio  :: [https://website-sulthan.vercel.app/](https://website-sulthan.vercel.app/)                     │
+│  linkedin   :: [https://linkedin.com/in/sulthan-abdi-dzikry](https://linkedin.com/in/sulthan-abdi-dzikry)             │
+│  github     :: [https://github.com/AbdiDzikry](https://github.com/AbdiDzikry)                           │
+│  medium     :: [https://medium.com/@sulthanabdi](https://medium.com/@sulthanabdi)                         │
+│  email      :: sulthanabdi1@gmail.com                                  │
+├────────────────────────────────────────────────────────────────────────┤
+│  STATUS     :: READY TO ENGINEER SOMETHING MEANINGFUL                  │
+╰────────────────────────────────────────────────────────────────────────╯
+```
+
+<div align="center">
+
+<br/>
+
+<img src="https://img.shields.io/badge/KEEP-IMPROVING-FFB7C5?style=for-the-badge&labelColor=3D2531" alt="Keep Improving" />
+<img src="https://img.shields.io/badge/THINK-DIFFERENTLY-F48FB1?style=for-the-badge&labelColor=3D2531" alt="Think Differently" />
+<img src="https://img.shields.io/badge/BUILD-WITH-PURPOSE-E87A90?style=for-the-badge&labelColor=3D2531" alt="Build With Purpose" />
+
+```text
+╭──────────────────────────────────────────────────────────────────────────╮
+│                                                                          │
+│                 ONE STEP BETTER THAN YESTERDAY.                          │
+│                  KAIZEN NEVER TRULY ENDS.  ✿                             │
+│                                                                          │
+│                  STAY CURIOUS. STAY BOLD.                                │
+│                                                                          │
+╰──────────────────────────────────────────────────────────────────────────╯
+```
+
+<sub><b>今日より少し良く。明日よりさらに。 · SAKURA EDITION × INDUSTRIAL DISCIPLINE</b></sub>
+
+</div>
